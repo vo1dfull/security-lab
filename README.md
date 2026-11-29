@@ -14,7 +14,7 @@ A hands-on cybersecurity workspace focused on understanding, building, and exper
 
 | Project | Description | Language |
 |---|---|---|
-| [threathunter](threathunter/) | Mini SOC script: system, network, process and authentication checks on Linux | Bash |
+| [threathunter](threathunter/) | System health, driver and intrusion-sign checker with a live terminal dashboard, plus a sandbox and threat simulators for testing | Bash |
 
 More projects and experiments will be added here as they develop.
 

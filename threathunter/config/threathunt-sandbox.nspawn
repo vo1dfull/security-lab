@@ -1,0 +1,18 @@
+# threathunt-sandbox.nspawn
+# systemd-nspawn configuration for the threathunt sandbox container.
+# Copy to: /etc/systemd/nspawn/threathunt-sandbox.nspawn
+# Then boot with: machinectl start threathunt-sandbox
+# or: systemd-nspawn -b -D /var/lib/machines/threathunt-sandbox
+
+[Exec]
+Boot=yes
+PrivateUsers=no
+
+[Network]
+# Use host network so threathunt sees real ports (showcase mode).
+# For full isolation, change to: VirtualEthernet=yes and add Port=...
+VirtualEthernet=no
+
+[Files]
+Bind=/home/zenyth/threathunt:/root/threathunt
+Bind=/home/zenyth/Downloads:/root/downloads
