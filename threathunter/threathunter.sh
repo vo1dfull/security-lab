@@ -42,19 +42,6 @@ else
     echo "No suspicious process locations detected."
 fi
 echo
-echo "[ SUSPICIOUS PROCESS CHECK ]"
-echo "=========================================="
-
-SUSPICIOUS=$(ps -eo pid,user,comm,args | grep -E "/tmp/|/dev/shm/" | grep -v grep)
-
-if [ -n "$SUSPICIOUS" ]; then
-    echo "WARNING: Process found in a suspicious location!"
-    echo
-    echo "$SUSPICIOUS"
-else
-    echo "No suspicious process locations detected."
-fi
-echo
 echo "[ AUTHENTICATION HUNT ]"
 echo "=========================================="
 
