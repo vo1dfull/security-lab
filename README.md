@@ -12,7 +12,11 @@ A hands-on cybersecurity workspace focused on understanding, building, and exper
 
 ## Projects
 
-Projects and experiments will be documented here as they develop.
+| Project | Description | Language |
+|---|---|---|
+| [threathunter](threathunter/) | Mini SOC script: system, network, process and authentication checks on Linux | Bash |
+
+More projects and experiments will be added here as they develop.
 
 ## Learning Approach
 
