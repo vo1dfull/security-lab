@@ -31,4 +31,4 @@ Some checks (like reading the system journal) show more when run with `sudo`.
 - Save the output to a timestamped report file
 - Check for new user accounts or changes to `/etc/passwd`
 - Look for unexpected cron jobs
--
+- uh
