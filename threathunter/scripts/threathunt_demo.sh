@@ -12,7 +12,7 @@ SRC_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
 sync_script() {
     if [[ ! -d "$ROOT" ]]; then
-        echo "No container. Create it first: sudo $SRC_DIR/threathunt_sandbox_setup.sh"
+        echo "No container. Create it first: sudo $SRC_DIR/scripts/threathunt_sandbox_setup.sh"
         exit 1
     fi
     cp "$SRC_DIR/src/threathunt.sh" "$ROOT/usr/local/bin/threathunt"

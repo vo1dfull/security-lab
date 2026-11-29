@@ -72,7 +72,7 @@ threathunt --all
 ```bash
 chmod +x src/threathunt.sh
 ./src/threathunt.sh            # terminal dashboard
-./threathunt.sh --all      # non-interactive full scan
+./src/threathunt.sh --all      # non-interactive full scan
 ```
 
 ## Threat simulation (testing only)
@@ -111,4 +111,3 @@ removes them. **Use only in a VM or container.**
 ## License
 
 MIT
-```

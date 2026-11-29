@@ -14,5 +14,7 @@ PrivateUsers=no
 VirtualEthernet=no
 
 [Files]
-Bind=/home/zenyth/threathunt:/root/threathunt
-Bind=/home/zenyth/Downloads:/root/downloads
+# Optional: share folders from your machine into the container.
+# Replace <your-user> with your Linux username, then uncomment:
+#Bind=/home/<your-user>/threathunt:/root/threathunt
+#Bind=/home/<your-user>/Downloads:/root/downloads
