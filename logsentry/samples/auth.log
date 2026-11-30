@@ -1,0 +1,83 @@
+Mar 14 01:49:00 web-prod-01 sshd[4739]: Invalid user user from 192.0.2.241 port 46761
+Mar 14 01:54:00 web-prod-01 sshd[4754]: Invalid user admin1 from 192.0.2.218 port 45234
+Mar 14 02:16:00 web-prod-01 sshd[4699]: Invalid user user from 192.0.2.133 port 38342
+Mar 14 02:40:00 web-prod-01 sshd[4716]: Invalid user admin1 from 192.0.2.149 port 50476
+Mar 14 03:10:00 web-prod-01 sshd[4035]: Invalid user admin from 198.51.100.23 port 53010
+Mar 14 03:10:01 web-prod-01 sshd[4059]: Failed password for invalid user admin from 198.51.100.23 port 56029 ssh2
+Mar 14 03:10:57 web-prod-01 sshd[4070]: Invalid user test from 198.51.100.23 port 51963
+Mar 14 03:10:58 web-prod-01 sshd[4092]: Failed password for invalid user test from 198.51.100.23 port 58169 ssh2
+Mar 14 03:11:42 web-prod-01 sshd[4116]: Invalid user oracle from 198.51.100.23 port 53571
+Mar 14 03:11:43 web-prod-01 sshd[4142]: Failed password for invalid user oracle from 198.51.100.23 port 42848 ssh2
+Mar 14 03:12:47 web-prod-01 sshd[4166]: Invalid user postgres from 198.51.100.23 port 39483
+Mar 14 03:12:48 web-prod-01 sshd[4194]: Failed password for invalid user postgres from 198.51.100.23 port 36349 ssh2
+Mar 14 03:13:48 web-prod-01 sshd[4199]: Failed password for ubuntu from 198.51.100.23 port 45833 ssh2
+Mar 14 03:14:40 web-prod-01 sshd[4222]: Failed password for git from 198.51.100.23 port 55679 ssh2
+Mar 14 03:15:25 web-prod-01 sshd[4242]: Invalid user ftpuser from 198.51.100.23 port 45985
+Mar 14 03:15:26 web-prod-01 sshd[4244]: Failed password for invalid user ftpuser from 198.51.100.23 port 54517 ssh2
+Mar 14 03:16:08 web-prod-01 sshd[4252]: Invalid user pi from 198.51.100.23 port 52247
+Mar 14 03:16:09 web-prod-01 sshd[4268]: Failed password for invalid user pi from 198.51.100.23 port 47871 ssh2
+Mar 14 03:16:39 web-prod-01 sshd[4289]: Invalid user guest from 198.51.100.23 port 58842
+Mar 14 03:16:40 web-prod-01 sshd[4328]: Failed password for invalid user guest from 198.51.100.23 port 55026 ssh2
+Mar 14 03:17:29 web-prod-01 sshd[4345]: Invalid user support from 198.51.100.23 port 52540
+Mar 14 03:17:30 web-prod-01 sshd[4358]: Failed password for invalid user support from 198.51.100.23 port 59113 ssh2
+Mar 14 03:18:25 web-prod-01 sshd[4392]: Invalid user jenkins from 198.51.100.23 port 34973
+Mar 14 03:18:26 web-prod-01 sshd[4429]: Failed password for invalid user jenkins from 198.51.100.23 port 53040 ssh2
+Mar 14 03:19:35 web-prod-01 sshd[4434]: Invalid user hadoop from 198.51.100.23 port 34205
+Mar 14 03:19:36 web-prod-01 sshd[4474]: Failed password for invalid user hadoop from 198.51.100.23 port 46119 ssh2
+Mar 14 03:34:00 web-prod-01 sshd[4524]: Invalid user user from 192.0.2.172 port 47589
+Mar 14 07:06:00 web-prod-01 sshd[4793]: Invalid user www from 192.0.2.190 port 54947
+Mar 14 07:33:00 web-prod-01 sshd[4848]: Invalid user admin1 from 192.0.2.185 port 53227
+Mar 14 08:59:00 web-prod-01 sshd[4824]: Invalid user user from 192.0.2.154 port 37228
+Mar 14 09:02:00 web-prod-01 sshd[4888]: Accepted publickey for alice from 10.0.4.21 port 59047 ssh2: ED25519 SHA256:q8x
+Mar 14 09:06:00 web-prod-01 sudo[4915]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Mar 14 09:07:00 web-prod-01 sudo[4926]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Mar 14 10:43:00 web-prod-01 sshd[4552]: Invalid user www from 192.0.2.103 port 43699
+Mar 14 11:07:00 web-prod-01 sshd[4957]: Accepted publickey for git from 10.0.4.30 port 56292 ssh2: ED25519 SHA256:k2p
+Mar 14 13:22:00 web-prod-01 sshd[4835]: Invalid user www from 192.0.2.209 port 41054
+Mar 14 13:40:05 web-prod-01 sshd[4978]: Failed password for deploy from 203.0.113.77 port 53148 ssh2
+Mar 14 13:40:08 web-prod-01 sshd[5013]: Failed password for deploy from 203.0.113.77 port 33758 ssh2
+Mar 14 13:40:15 web-prod-01 sshd[5041]: Failed password for deploy from 203.0.113.77 port 39063 ssh2
+Mar 14 13:40:20 web-prod-01 sshd[5076]: Failed password for deploy from 203.0.113.77 port 57777 ssh2
+Mar 14 13:40:25 web-prod-01 sshd[5102]: Failed password for deploy from 203.0.113.77 port 58353 ssh2
+Mar 14 13:40:34 web-prod-01 sshd[5117]: Failed password for deploy from 203.0.113.77 port 44521 ssh2
+Mar 14 13:40:39 web-prod-01 sshd[5155]: Failed password for deploy from 203.0.113.77 port 47188 ssh2
+Mar 14 13:40:45 web-prod-01 sshd[5180]: Failed password for deploy from 203.0.113.77 port 53626 ssh2
+Mar 14 13:40:49 web-prod-01 sshd[5198]: Failed password for deploy from 203.0.113.77 port 53204 ssh2
+Mar 14 13:40:58 web-prod-01 sshd[5214]: Failed password for deploy from 203.0.113.77 port 57222 ssh2
+Mar 14 13:41:04 web-prod-01 sshd[5220]: Failed password for deploy from 203.0.113.77 port 59412 ssh2
+Mar 14 13:41:10 web-prod-01 sshd[5221]: Failed password for deploy from 203.0.113.77 port 55510 ssh2
+Mar 14 13:41:15 web-prod-01 sshd[5239]: Failed password for deploy from 203.0.113.77 port 35579 ssh2
+Mar 14 13:41:21 web-prod-01 sshd[5278]: Failed password for deploy from 203.0.113.77 port 50042 ssh2
+Mar 14 13:41:27 web-prod-01 sshd[5281]: Failed password for deploy from 203.0.113.77 port 37340 ssh2
+Mar 14 13:41:36 web-prod-01 sshd[5319]: Failed password for deploy from 203.0.113.77 port 49292 ssh2
+Mar 14 13:41:42 web-prod-01 sshd[5348]: Failed password for deploy from 203.0.113.77 port 39175 ssh2
+Mar 14 13:41:45 web-prod-01 sshd[5364]: Failed password for deploy from 203.0.113.77 port 54624 ssh2
+Mar 14 13:41:50 web-prod-01 sshd[5396]: Failed password for deploy from 203.0.113.77 port 34480 ssh2
+Mar 14 13:41:59 web-prod-01 sshd[5410]: Failed password for deploy from 203.0.113.77 port 56262 ssh2
+Mar 14 13:42:04 web-prod-01 sshd[5432]: Failed password for deploy from 203.0.113.77 port 50297 ssh2
+Mar 14 13:42:09 web-prod-01 sshd[5439]: Failed password for deploy from 203.0.113.77 port 51772 ssh2
+Mar 14 13:42:17 web-prod-01 sshd[5449]: Failed password for deploy from 203.0.113.77 port 60831 ssh2
+Mar 14 13:42:24 web-prod-01 sshd[5487]: error: maximum authentication attempts exceeded for deploy from 203.0.113.77 port 58010 ssh2 [preauth]
+Mar 14 13:43:04 web-prod-01 sshd[5490]: Failed password for deploy from 203.0.113.77 port 54774 ssh2
+Mar 14 13:43:12 web-prod-01 sshd[5522]: Failed password for deploy from 203.0.113.77 port 51132 ssh2
+Mar 14 13:43:17 web-prod-01 sshd[5532]: Failed password for deploy from 203.0.113.77 port 33287 ssh2
+Mar 14 13:43:21 web-prod-01 sshd[5538]: Failed password for deploy from 203.0.113.77 port 48034 ssh2
+Mar 14 13:43:30 web-prod-01 sshd[5578]: Failed password for deploy from 203.0.113.77 port 54044 ssh2
+Mar 14 13:43:36 web-prod-01 sshd[5580]: Failed password for deploy from 203.0.113.77 port 47761 ssh2
+Mar 14 13:43:40 web-prod-01 sshd[5593]: Accepted password for deploy from 203.0.113.77 port 58678 ssh2
+Mar 14 13:45:40 web-prod-01 sudo[5604]:   deploy : 3 incorrect password attempts ; TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Mar 14 13:50:40 web-prod-01 sudo[5620]:   deploy : TTY=pts/1 ; PWD=/tmp ; USER=root ; COMMAND=/bin/bash
+Mar 14 13:51:10 web-prod-01 useradd[5635]: new group: name=sysupdate, GID=1002
+Mar 14 13:51:10 web-prod-01 useradd[5638]: new user: name=sysupdate, UID=1002, GID=1002, home=/home/sysupdate, shell=/bin/bash, from=/dev/pts/1
+Mar 14 13:51:22 web-prod-01 usermod[5667]: add 'sysupdate' to group 'sudo'
+Mar 14 13:51:22 web-prod-01 usermod[5697]: add 'sysupdate' to shadow group 'sudo'
+Mar 14 13:51:30 web-prod-01 passwd[5723]: pam_unix(passwd:chauthtok): password changed for root
+Mar 14 16:38:00 web-prod-01 sshd[4661]: Invalid user www from 192.0.2.238 port 56651
+Mar 14 16:53:00 web-prod-01 sshd[4638]: Invalid user admin1 from 192.0.2.249 port 33572
+Mar 14 18:03:00 web-prod-01 sshd[4604]: Invalid user www from 192.0.2.234 port 38829
+Mar 14 19:03:00 web-prod-01 sshd[4678]: Invalid user www from 192.0.2.245 port 41198
+Mar 14 19:31:00 web-prod-01 sshd[4588]: Invalid user www from 192.0.2.158 port 34269
+Mar 14 20:41:00 web-prod-01 sshd[4749]: Invalid user admin1 from 192.0.2.110 port 42188
+Mar 14 22:02:00 web-prod-01 sshd[4600]: Invalid user user from 192.0.2.178 port 52802
+Mar 14 23:03:00 web-prod-01 sshd[4487]: Invalid user www from 192.0.2.104 port 39217
+Mar 15 02:47:19 web-prod-01 sshd[5743]: Accepted publickey for root from 192.0.2.14 port 54828 ssh2: RSA SHA256:zz9

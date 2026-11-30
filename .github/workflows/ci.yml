@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  logsentry:
+    name: logsentry (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests
+        run: python -m unittest discover -s logsentry/tests -v
+      - name: Sample log is reproducible
+        run: |
+          python logsentry/samples/generate_sample.py > /tmp/auth.log
+          diff -u logsentry/samples/auth.log /tmp/auth.log
+      - name: Demo run
+        run: python logsentry/logsentry.py logsentry/samples/auth.log --year 2026 --no-color
+
+  threathunter:
+    name: threathunter (bash syntax)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: bash -n
+        run: |
+          for f in threathunter/src/*.sh threathunter/scripts/*.sh; do
+            echo "checking $f"; bash -n "$f"
+          done

@@ -1,5 +1,7 @@
 # Security Lab
 
+[![CI](https://github.com/vo1dfull/security-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/vo1dfull/security-lab/actions/workflows/ci.yml)
+
 A hands-on cybersecurity workspace focused on understanding, building, and experimenting with security tools.
 
 ## Focus Areas
@@ -15,6 +17,7 @@ A hands-on cybersecurity workspace focused on understanding, building, and exper
 | Project | Description | Language |
 |---|---|---|
 | [threathunter](threathunter/) | System health, driver and intrusion-sign checker with a live terminal dashboard, plus a sandbox and threat simulators for testing | Bash |
+| [logsentry](logsentry/) | Auth log analyzer: detects brute force, spraying, credential compromise and persistence, maps them to MITRE ATT&CK, and rebuilds the attacker's timeline | Python |
 
 More projects and experiments will be added here as they develop.
 
