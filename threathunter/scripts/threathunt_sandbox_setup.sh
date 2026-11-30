@@ -23,13 +23,14 @@ create() {
     systemd-nspawn -q -D "$ROOT" -- /bin/bash -c '
         apt-get update -qq
         DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \
-            bash procps iproute2 pciutils curl lsof whiptail netcat-openbsd python3
+            bash procps iproute2 pciutils curl lsof whiptail netcat-openbsd python3 iptables
         echo "deps installed"
     '
     # copy scripts into container
     cp "$SCRIPT_DIR/src/threathunt.sh" "$ROOT/usr/local/bin/threathunt"
     cp "$SCRIPT_DIR/scripts/threathunt_test_env.sh" "$ROOT/usr/local/bin/threathunt_test_env.sh"
-    chmod +x "$ROOT/usr/local/bin/threathunt" "$ROOT/usr/local/bin/threathunt_test_env.sh"
+    cp "$SCRIPT_DIR/scripts/threathunt_test_env_full.sh" "$ROOT/usr/local/bin/threathunt_test_env_full.sh"
+    chmod +x "$ROOT"/usr/local/bin/threathunt*
     echo "==> Container ready."
     echo "    Boot it with: sudo $0 --run"
 }
