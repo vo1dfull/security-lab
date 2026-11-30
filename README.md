@@ -14,7 +14,7 @@ A hands-on cybersecurity workspace focused on understanding, building, and exper
 
 | Project | Description | Language |
 |---|---|---|
-| [threathunter](threathunter/) | System health, driver and intrusion-sign checker with a live terminal dashboard, plus a sandbox and threat simulators for testing | Bash |
+| [threathunter](threathunter/) | System health, driver and intrusion-sign checker with a live terminal dashboard. Its **Attack Storyline** rebuilds separate findings into one attack timeline, and **Coordinated Eviction** removes the attacker in dependency order. Includes a sandbox and threat simulators | Bash |
 
 More projects and experiments will be added here as they develop.
 
