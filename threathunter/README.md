@@ -234,4 +234,4 @@ threathunter/
 
 ## License
 
-MIT
+MIT.
