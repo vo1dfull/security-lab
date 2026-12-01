@@ -34,23 +34,24 @@ create() {
     # 4. Empty-password account (critical) — requires root + shadow access
     if [[ "$(id -u)" -eq 0 ]]; then
         useradd -m th_test_emptypass 2>/dev/null
-        chpasswd <<< "th_test_emptypass:" 2>/dev/null
+        passwd -d th_test_emptypass >/dev/null 2>&1   # truly empty password field
         echo "created th_test_emptypass with empty password"
     fi
 
     echo
     echo "Done. Run: sudo threathunt   (or threathunt intrusion --all)"
+    echo "For the full multi-step attack story, use threathunt_test_env_full.sh instead."
     echo "Then clean up with: sudo $0 --cleanup"
 }
 
 cleanup() {
     echo "Cleaning up test threats..."
-    pkill -f th_test_proc 2>/dev/null
+    pkill -f '^/tmp/th_test_proc' 2>/dev/null   # anchored: don't kill shells that merely mention it
     pkill -f "nc -l -p $TESTPORT" 2>/dev/null
     pkill -f "bind(('0.0.0.0',$TESTPORT))" 2>/dev/null
     rm -f /tmp/th_test_proc
-    userdel -r "$TESTUSER" 2>/dev/null
-    userdel -r th_test_emptypass 2>/dev/null
+    userdel -rf "$TESTUSER" 2>/dev/null      # -f: a UID-0 account always "has processes"
+    userdel -rf th_test_emptypass 2>/dev/null
     rm -f "$MARKER"
     echo "Cleanup complete."
 }
